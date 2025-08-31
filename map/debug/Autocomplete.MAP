@@ -1,0 +1,66 @@
+  401078     1549 Code                AUTOCOMPLETE_TEXT
+  4025C4       4F Code                IDLL32_TEXT
+  403000       75 Initialized Data    AUTOCOMPLETE_CONST
+  403078       E4 Initialized Data    AUTOCOMPLETE_DATA
+  40315C       44 Initialized Data    IDLL32_DATA
+  4031A0        0 Initialized Data    __CPPINI_CONS
+  4031A0       1C Initialized Data    __CPPINI_CONST
+  4031BC        4 Initialized Data    __CPPINI_END
+  4031C0        0 Initialized Data    __INIVMT_CONS
+  4031C0        8 Initialized Data    __INIVMT_CONST
+  4031C8        0 Initialized Data    __INIVMT_CONST_END
+  404000        8 __T_L_S__DAT
+  404008        0 __T_L_S__DATA_END
+  404010        0 __T_L_S__BS
+  404010        0 __T_L_S__BSS_END
+
+  401078 GETCURSORPOSITION@F12AUTOCOMPLETEl
+  401154 JOINSTRINGS@F12AUTOCOMPLETEsbsbl
+  4011F8 GETVALUEENTERED@F12AUTOCOMPLETE
+  401274 TAKEEVENT@F12AUTOCOMPLETE
+  402034 INIT@F12AUTOCOMPLETElRsbllll11IFILEACCESS
+  402548 DESTRUCT@F12AUTOCOMPLETE
+  4025A4 CONSTRUCT@F12AUTOCOMPLETE
+  403078 TYPE$AUTOCOMPLETE
+  40314C VMT$AUTOCOMPLETE
+  4031C0 VMTP$AUTOCOMPLETE
+  406000 __import_section_start
+  406390 __import_section_end
+
+Imports
+ClaRUN.dll:Cla$DPopLong 4060AC
+ClaRUN.dll:Cla$EVENT 4060B0,401000
+ClaRUN.dll:Cla$FIELD 4060B4,401008
+ClaRUN.dll:Cla$FORWARDKEY 4060B8,401010
+ClaRUN.dll:Cla$freestr 4060BC
+ClaRUN.dll:Cla$FreeUfo 4060C0
+ClaRUN.dll:Cla$GetPropS 4060C4
+ClaRUN.dll:Cla$KEYCODE 4060C8,401018
+ClaRUN.dll:Cla$Mem2Ufo 4060CC
+ClaRUN.dll:Cla$MessageBox 4060D0,401020
+ClaRUN.dll:Cla$NewMemB 4060D4
+ClaRUN.dll:Cla$PopTemp 4060D8
+ClaRUN.dll:Cla$POST 4060DC,401028
+ClaRUN.dll:Cla$PushLong 4060E0
+ClaRUN.dll:Cla$PushNull 4060E4
+ClaRUN.dll:Cla$PushString 4060E8
+ClaRUN.dll:Cla$SetPropS 4060EC
+ClaRUN.dll:Cla$SetPropV 4060F0
+ClaRUN.dll:Cla$Stack2DStack 4060F4
+ClaRUN.dll:Cla$StackCLIP 4060F8,401030
+ClaRUN.dll:Cla$StackConcat 4060FC
+ClaRUN.dll:Cla$StackHeap 406100
+ClaRUN.dll:Cla$StackLen 406104,401038
+ClaRUN.dll:Cla$StackRotate 406108
+ClaRUN.dll:Cla$StackSUB 40610C,401040
+ClaRUN.dll:_free 406110
+ClaRUN.dll:__a_chkstk 406114,401048
+ClaRUN.dll:__e_stack 406118,401050
+ClaRUN.dll:__sysinit 40611C,401058
+ClaRUN.dll:__systerm 406120,401060
+ClaRUN.dll:__systhrinit 406124,401068
+ClaRUN.dll:__systhrterm 406128,401070
+
+
+
+Entry Point:   4025E4

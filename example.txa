@@ -1,0 +1,125 @@
+[PROCEDURE]
+NAME TestDataUpdate
+CATEGORY 'Form'
+[COMMON]
+DESCRIPTION 'Form People'
+FROM ABC Window
+[DATA]
+CurrentTab                STRING(80)
+[FILES]
+[PRIMARY]
+People
+[INSTANCE]
+2
+[PROMPTS]
+%ButtonAction DEPEND %Control STRING TIMES 0
+
+%ButtonRunName DEPEND %Control STRING TIMES 0
+
+%ButtonRunParameters DEPEND %Control STRING TIMES 0
+
+%ButtonProcedure DEPEND %Control PROCEDURE TIMES 0
+
+%ButtonThread DEPEND %Control LONG TIMES 0
+
+%ButtonThreadStack DEPEND %Control @n7 TIMES 0
+
+%ButtonParameters DEPEND %Control STRING TIMES 0
+
+%ButtonRequest DEPEND %Control STRING TIMES 0
+
+%PreLookupKey DEPEND %Control KEY TIMES 0
+
+%PreLookupField DEPEND %Control COMPONENT TIMES 0
+
+%PreLookupProcedure DEPEND %Control PROCEDURE TIMES 0
+
+%PostLookupKey DEPEND %Control KEY TIMES 0
+
+%PostLookupField DEPEND %Control COMPONENT TIMES 0
+
+%PostLookupProcedure DEPEND %Control PROCEDURE TIMES 0
+
+%ForceWindowRefresh DEPEND %Control LONG TIMES 0
+[ADDITION]
+NAME ABC RecordValidation
+[INSTANCE]
+INSTANCE 1
+PROCPROP
+[PROMPTS]
+%ValidateOnAccept LONG  (1)
+%ValidateOnNonStopSelect LONG  (1)
+%ControlsExcluded MULTI LONG  ()
+%ControlToExclude DEPEND %ControlsExcluded STRING TIMES 0
+[ADDITION]
+NAME ABC SaveButton
+[INSTANCE]
+INSTANCE 2
+PROCPROP
+[PROMPTS]
+%InsertAllowed LONG  (1)
+%InsertMessage @S40  ('Record Will Be Added')
+%ChangeAllowed LONG  (1)
+%ChangeMessage @S40  ('Record Will Be Changed')
+%DeleteAllowed LONG  (1)
+%DeleteMessage @S40  ('Record Will Be Deleted')
+%ViewMessage @S40  ('View Record')
+%MessageHeader LONG  (0)
+%ActionOnDelete STRING  ('Standard Warning')
+%PrimingFields MULTI LONG  ()
+%PrimedField DEPEND %PrimingFields FIELD TIMES 0
+
+%PrimedValue DEPEND %PrimingFields @S255 TIMES 0
+
+%ActionOnCancel STRING  ('Confirm cancel')
+%MessageLocation STRING  ('Title Bar')
+%MessageStatusSection @n1  (0)
+
+%HistoryKey        DEFAULT (CtrlH)
+
+%AppendToTitle LONG  ()
+%AppendToTitleID @S255  ('')
+[ADDITION]
+NAME ABC CancelButton
+[INSTANCE]
+INSTANCE 3
+[ADDITION]
+NAME ABC HelpButton
+[INSTANCE]
+INSTANCE 4
+[ADDITION]
+NAME ABC ViewFormActions
+[INSTANCE]
+INSTANCE 5
+[ADDITION]
+NAME ABC WindowResize
+[INSTANCE]
+INSTANCE 6
+[PROMPTS]
+%UseAppStrategy    DEFAULT (1)
+%AppStrategy       DEFAULT ('Surface')
+%RestrictMinSize   DEFAULT (1)
+%WindowMinWidth    DEFAULT (0)
+%WindowMaxWidth    DEFAULT (0)
+[WINDOW]
+QuickWindow WINDOW('Form People'),AT(,,358,126),RESIZE,IMM,GRAY,MDI,HLP('TestDataUpdate'),FONT('Microsoft Sans Serif',8,,400,1),CENTER,SYSTEM
+  SHEET,AT(4,4,350,100),USE(?CurrentTab),#ORIG(CurrentTab)
+    TAB('&1) General'),USE(?Tab:1)
+         PROMPT('Id:'),USE(?Peo:Id:Prompt),TRN,AT(8,20),#ORIG(?Peo:Id:Prompt),#LINK(Peo:Id)
+         ENTRY(@n-14),USE(Peo:Id),RIGHT(1),AT(61,20,64,10),#ORIG(Peo:Id),#LINK(?Peo:Id:Prompt)
+         PROMPT('Name:'),USE(?Peo:Name:Prompt),TRN,AT(8,34),#ORIG(?Peo:Name:Prompt),#LINK(Peo:Name)
+         ENTRY(@s50),USE(Peo:Name),AT(61,34,204,10),#ORIG(Peo:Name),#LINK(?Peo:Name:Prompt)
+         PROMPT('Address:'),USE(?Peo:Address:Prompt),TRN,AT(8,48),#ORIG(?Peo:Address:Prompt),#LINK(Peo:Address)
+         ENTRY(@s50),USE(Peo:Address),AT(61,48,204,10),#ORIG(Peo:Address),#LINK(?Peo:Address:Prompt)
+         PROMPT('City:'),USE(?Peo:City:Prompt),TRN,AT(8,62),#ORIG(?Peo:City:Prompt),#LINK(Peo:City)
+         ENTRY(@s50),USE(Peo:City),AT(61,62,204,10),#ORIG(Peo:City),#LINK(?Peo:City:Prompt)
+         PROMPT('Postal Code:'),USE(?Peo:PostalCode:Prompt),TRN,AT(8,76),#ORIG(?Peo:PostalCode:Prompt),#LINK(Peo:PostalCode)
+         ENTRY(@s10),USE(Peo:PostalCode),AT(61,76,44,10),#ORIG(Peo:PostalCode),#LINK(?Peo:PostalCode:Prompt)
+         PROMPT('Comments:'),USE(?Peo:Comments:Prompt),TRN,AT(8,90),#ORIG(?Peo:Comments:Prompt),#LINK(Peo:Comments)
+         ENTRY(@s255),USE(Peo:Comments),AT(61,90,289,10),#ORIG(Peo:Comments),#LINK(?Peo:Comments:Prompt)
+    END
+  END
+  BUTTON('&OK'),AT(199,108,49,14),USE(?OK),ICON('WAOK.ICO'),FLAT,MSG('Accept data and close the window'),TIP('Accept data and close the window'),LEFT,DEFAULT,#SEQ(2),#ORIG(?OK)
+  BUTTON('&Cancel'),AT(252,108,49,14),USE(?Cancel),ICON('WACANCEL.ICO'),FLAT,MSG('Cancel operation'),TIP('Cancel operation'),LEFT,#SEQ(3),#ORIG(?Cancel)
+  BUTTON('&Help'),AT(305,108,49,14),USE(?Help),ICON('WAHELP.ICO'),FLAT,MSG('See Help Window'),TIP('See Help Window'),LEFT,STD(STD:Help),#SEQ(4),#ORIG(?Help)
+ END

@@ -1,0 +1,122 @@
+Started 
+Heap handle: 05950000
+start process D:\Project\ChelAutoComplete\example.exe
+Command line :> "C:\Clarion12\bin\Cladb.exe"  -s Debug  -c "C:\Users\brunk\AppData\Roaming\SoftVelocity\Clarion\12.0"  "D:\Project\ChelAutoComplete\example.exe" 
+Command line :> "D:\Project\ChelAutoComplete\example.exe" 
+Redirection file :> 
+CREATE_PROCESS_DEBUG_EVENT  ! No image name found
+g.debug_name D:\Project\ChelAutoComplete\example.exe
+BaseOfImage                00970000
+CREATE_PROCESS_DEBUG_EVENT: process main thread tid=000067AC
+thread handle=00000600
+ntdll.dll Loaded at: 773A0000
+No debug information
+KERNEL32.dll Loaded at: 766E0000
+No debug information
+KERNELBASE.dll Loaded at: 76DD0000
+No debug information
+CREATE_THREAD_DEBUG_EVENT: tid=00000C68
+thread handle=00000630
+CREATE_THREAD_DEBUG_EVENT: tid=00003AC0
+thread handle=00000610
+Autocomplete.dll Loaded at: 6DA60000
+CREATE_THREAD_DEBUG_EVENT: tid=00000C08
+thread handle=00000618
+ClaASC.dll Loaded at: 549F0000
+No debug information
+ClaTPS.dll Loaded at: 54800000
+No debug information
+ClaRUN.dll Loaded at: 54820000
+WslDb$$NotifyDebugger 54905948
+ClaRUN.dll Loaded at: 00D00000
+UNLOAD_DLL_DEBUG_EVENT: ClaRUN
+BaseOfDll               00D00000
+COMDLG32.dll Loaded at: 75D80000
+No debug information
+ADVAPI32.dll Loaded at: 75E40000
+No debug information
+msvcp_win.dll Loaded at: 754F0000
+No debug information
+ADVAPI32.dll Loaded at: 00D00000
+No debug information
+UNLOAD_DLL_DEBUG_EVENT: BaseOfDll 00D00000
+GDI32.dll Loaded at: 771D0000
+No debug information
+msvcrt.dll Loaded at: 76D00000
+No debug information
+ucrtbase.dll Loaded at: 767E0000
+No debug information
+combase.dll Loaded at: 75260000
+No debug information
+win32u.dll Loaded at: 76910000
+No debug information
+SECHOST.dll Loaded at: 751D0000
+No debug information
+RPCRT4.dll Loaded at: 770A0000
+No debug information
+gdi32full.dll Loaded at: 75010000
+No debug information
+SHCORE.dll Loaded at: 75100000
+No debug information
+USER32.dll Loaded at: 74E40000
+No debug information
+SHLWAPI.dll Loaded at: 77220000
+No debug information
+ole32.dll Loaded at: 76A90000
+No debug information
+COMCTL32.dll Loaded at: 703C0000
+No debug information
+SHELL32.dll Loaded at: 75580000
+No debug information
+OLEAUT32.dll Loaded at: 75BC0000
+No debug information
+WinTypes.dll Loaded at: 76930000
+No debug information
+MPR.dll Loaded at: 70B70000
+No debug information
+oledlg.dll Loaded at: 6F650000
+No debug information
+WINSPOOL.DRV Loaded at: 706D0000
+No debug information
+CFGMGR32.dll Loaded at: 724D0000
+No debug information
+IMM32.dll Loaded at: 75D50000
+No debug information
+MSIMG32.dll Loaded at: 70760000
+No debug information
+Windows.Storage.dll Loaded at: 73C50000
+No debug information
+UxTheme.dll Loaded at: 70640000
+No debug information
+MSCTF.dll Loaded at: 76440000
+No debug information
+VERSION.dll Loaded at: 74C20000
+No debug information
+UNLOAD_DLL_DEBUG_EVENT: BaseOfDll 74C20000
+TextShaping.dll Loaded at: 63EB0000
+No debug information
+USP10.dll Loaded at: 538E0000
+No debug information
+COMCTL32.dll Loaded at: 70180000
+No debug information
+AppCore.dll Loaded at: 74C30000
+No debug information
+bcryptPrimitives.dll Loaded at: 75C70000
+No debug information
+TextInputFramework.dll Loaded at: 6E410000
+No debug information
+CoreMessaging.dll Loaded at: 5E2A0000
+No debug information
+CoreUIComponents.dll Loaded at: 57C70000
+No debug information
+CRYPTBASE.dll Loaded at: 725C0000
+No debug information
+CREATE_THREAD_DEBUG_EVENT: tid=00001348
+thread handle=00000754
+CREATE_THREAD_DEBUG_EVENT: tid=000057A0
+thread handle=0000076C
+EXIT_THREAD_DEBUG_EVENT: tid=00003AC0
+EXIT_THREAD_DEBUG_EVENT: tid=00000C08
+EXIT_THREAD_DEBUG_EVENT: tid=00000C68
+EXIT_THREAD_DEBUG_EVENT: tid=00001348
+EXIT_THREAD_DEBUG_EVENT: tid=000057A0

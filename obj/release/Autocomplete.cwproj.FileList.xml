@@ -1,0 +1,24 @@
+﻿<File_List name="Autocomplete.cwproj" version="1">
+  <Opened_Files>
+    <file name="C:\CLARION12\LIB\CLARUN.LIB" />
+    <file name="C:\CLARION12\LIB\IDLL32.OBJ" />
+    <file name="C:\CLARION12\LIB\WIN32.LIB" />
+    <file name="C:\CLARION12\LIBSRC\WIN\BUILTINS.CLW" />
+    <file name="C:\CLARION12\LIBSRC\WIN\EQUATES.CLW" />
+    <file name="C:\CLARION12\LIBSRC\WIN\KEYCODES.CLW" />
+    <file name="C:\CLARION12\LIBSRC\WIN\PROPERTY.CLW" />
+    <file name="D:\PROJECT\CHELAUTOCOMPLETE\AUTOCOMPLETE.CLW" />
+    <file name="D:\PROJECT\CHELAUTOCOMPLETE\AUTOCOMPLETE.DLL" />
+    <file name="D:\PROJECT\CHELAUTOCOMPLETE\AUTOCOMPLETE.EXP" />
+    <file name="D:\PROJECT\CHELAUTOCOMPLETE\AUTOCOMPLETE.INC" />
+    <file name="D:\PROJECT\CHELAUTOCOMPLETE\AUTOCOMPLETE.LNK" />
+    <file name="D:\PROJECT\CHELAUTOCOMPLETE\OBJ\RELEASE\AUTOCOMPLETE.OBJ" />
+  </Opened_Files>
+  <Created_Files>
+    <file name="D:\PROJECT\CHELAUTOCOMPLETE\AUTOCOMPLETE.DLL" />
+    <file name="D:\PROJECT\CHELAUTOCOMPLETE\OBJ\RELEASE\AUTOCOMPLETE.OBJ" />
+  </Created_Files>
+  <ToCopy_Files>
+    <file name="CLARUN.DLL" />
+  </ToCopy_Files>
+</File_List>

@@ -1,0 +1,13 @@
+LIBRARY 'Autocomplete' GUI
+EXPORTS
+    TYPE$AutoComplete                            @?
+    VMT$AutoComplete                             @?
+    CONSTRUCT@F12AUTOCOMPLETE                    @?
+    DESTRUCT@F12AUTOCOMPLETE                     @?
+    INIT@F12AUTOCOMPLETElRsbllll11IFILEACCESS    @?
+    TAKEEVENT@F12AUTOCOMPLETE                    @?
+    GETVALUEENTERED@F12AUTOCOMPLETE              @?
+    JOINSTRINGS@F12AUTOCOMPLETEsbsbl             @?
+    GETCURSORPOSITION@F12AUTOCOMPLETEl           @?
+    
+    
